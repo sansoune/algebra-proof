@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: lean4-proof-runner
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: LEAN_RUNNER_SECRET
+        sync: false
