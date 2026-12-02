@@ -10,7 +10,7 @@ const execFileAsync = promisify(execFile);
 const PORT = Number(process.env.PORT ?? 10000);
 const SECRET = process.env.LEAN_RUNNER_SECRET ?? "";
 const MAX_CODE_CHARS = 15_000;
-const LEAN_TIMEOUT_MS = 12_000;
+const LEAN_TIMEOUT_MS = 25_000;
 
 // Serialize Lean executions so 512 MB RAM on Render Free is never overwhelmed
 let queue = Promise.resolve();
