@@ -14,7 +14,7 @@ RUN curl https://elan.lean-lang.org/elan-init.sh -sSf \
 WORKDIR /app
 COPY server.mjs /app/server.mjs
 
-RUN useradd -m -u 10001 leanuser && chown -R leanuser:leanuser /app
+RUN useradd -m -u 10001 leanuser && chown -R leanuser:leanuser /app /opt/elan
 USER leanuser
 
 ENV PORT=10000
