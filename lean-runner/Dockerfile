@@ -17,6 +17,8 @@ COPY server.mjs /app/server.mjs
 RUN useradd -m -u 10001 leanuser && chown -R leanuser:leanuser /app /opt/elan
 USER leanuser
 
+RUN lean --version
+
 ENV PORT=10000
 EXPOSE 10000
 
